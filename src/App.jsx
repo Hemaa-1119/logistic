@@ -19,6 +19,9 @@ import Reports from "./pages/admin/Reports.jsx";
 
 // Warehouse Manager Pages
 import WarehouseDashboard from "./pages/WarehouseManager/WarehouseDashboard.jsx";
+import Inventory from "./pages/WarehouseManager/Inventory.jsx";
+import orders from "./pages/WarehouseManager/orders.jsx";
+import Settings from "./pages/WarehouseManager/Settings.jsx";
 
 // Delivery Staff Pages
 import DeliveryDashboard from "./pages/DeliveryStaff/DeliveryDashboard.jsx";
@@ -27,6 +30,7 @@ import DeliveryDashboard from "./pages/DeliveryStaff/DeliveryDashboard.jsx";
 import UserDashboard from "./pages/user/UserDashboard.jsx";
 import UserProfile from "./components/User/UserProfile.jsx";
 import AddressUpdateForm from "./components/User/AddressUpdateForm.jsx";
+import Orders from "./pages/WarehouseManager/orders.jsx";
 
 function App() {
   return (
@@ -49,7 +53,11 @@ function App() {
           <Route path="/admin/reports" element={<Reports />} />
 
           {/* Warehouse Manager Routes */}
-          <Route path="/warehouse" element={<WarehouseDashboard />} />
+          <Route path="/warehouse-dashboard" element={<WarehouseDashboard />} />
+          <Route path="/inventory" element={<Inventory />} />
+          <Route path="/orders" element={<Orders />} />
+          <Route path="/settings" element={<Settings />} />
+          <Route path="/assign-driver" element={<AssignDriver />} />
 
           {/* Delivery Staff Routes */}
           <Route path="/delivery" element={<DeliveryDashboard />} />
